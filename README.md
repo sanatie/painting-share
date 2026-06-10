@@ -221,59 +221,63 @@ README_assets/screenshots
 五、项目目录结构
 ----------------
 
-painting-share
-├─ backend
-│  ├─ app
-│  │  ├─ models
-│  │  │  └─ user.py
-│  │  ├─ routes
-│  │  │  ├─ achievements.py
-│  │  │  ├─ activities.py
-│  │  │  ├─ comment_likes.py
-│  │  │  ├─ comment_replies.py
-│  │  │  ├─ comments.py
-│  │  │  ├─ danmaku.py
-│  │  │  ├─ favorites.py
-│  │  │  ├─ likes.py
-│  │  │  ├─ notifications.py
-│  │  │  ├─ paintings.py
-│  │  │  ├─ support.py
-│  │  │  ├─ users.py
-│  │  │  └─ videos.py
-│  │  ├─ schemas
-│  │  │  ├─ activity.py
-│  │  │  ├─ comment.py
-│  │  │  ├─ comment_like.py
-│  │  │  ├─ comment_reply.py
-│  │  │  ├─ danmaku.py
-│  │  │  ├─ like.py
-│  │  │  ├─ painting.py
-│  │  │  ├─ support.py
-│  │  │  ├─ user.py
-│  │  │  └─ video.py
-│  │  ├─ utils
-│  │  │  ├─ auth.py
-│  │  │  ├─ file_handler.py
-│  │  │  └─ password.py
-│  │  ├─ database.py
-│  │  ├─ dependencies.py
-│  │  └─ main.py
-│  ├─ painting_share.db
-│  └─ requirements.txt
-├─ frontend
-│  ├─ src
-│  │  ├─ api
-│  │  ├─ assets
-│  │  ├─ components
-│  │  ├─ router
-│  │  ├─ stores
-│  │  ├─ utils
-│  │  └─ views
-│  ├─ package.json
-│  └─ vite.config.js
-├─ README_assets
-│  └─ screenshots
-└─ README.txt
+```
+painting-share/
+├── backend/
+│   ├── app/
+│   │   ├── models/
+│   │   │   └── user.py
+│   │   ├── routes/
+│   │   │   ├── achievements.py
+│   │   │   ├── activities.py
+│   │   │   ├── comment_likes.py
+│   │   │   ├── comment_replies.py
+│   │   │   ├── comments.py
+│   │   │   ├── danmaku.py
+│   │   │   ├── favorites.py
+│   │   │   ├── likes.py
+│   │   │   ├── notifications.py
+│   │   │   ├── paintings.py
+│   │   │   ├── support.py
+│   │   │   ├── users.py
+│   │   │   └── videos.py
+│   │   ├── schemas/
+│   │   │   ├── activity.py
+│   │   │   ├── comment.py
+│   │   │   ├── comment_like.py
+│   │   │   ├── comment_reply.py
+│   │   │   ├── danmaku.py
+│   │   │   ├── like.py
+│   │   │   ├── painting.py
+│   │   │   ├── support.py
+│   │   │   ├── user.py
+│   │   │   └── video.py
+│   │   ├── utils/
+│   │   │   ├── auth.py
+│   │   │   ├── file_handler.py
+│   │   │   └── password.py
+│   │   ├── database.py
+│   │   ├── dependencies.py
+│   │   └── main.py
+│   ├── painting_share.db
+│   └── requirements.txt
+├── frontend/
+│   ├── src/
+│   │   ├── api/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── router/
+│   │   ├── stores/
+│   │   ├── utils/
+│   │   └── views/
+│   ├── package.json
+│   └── vite.config.js
+├── README_assets/
+│   └── screenshots/
+├── .gitignore
+├── README.md
+└── README.txt
+```
 
 
 六、后端启动
