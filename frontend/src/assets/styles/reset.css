@@ -1,0 +1,222 @@
+
+/* CSS Reset - 样式重置 */
+
+/* 盒模型重置 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* HTML 元素重置 */
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  tab-size: 4;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+body {
+  min-height: 100vh;
+  line-height: inherit;
+}
+
+/* 文本元素重置 */
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+p {
+  margin: 0;
+}
+
+/* 链接重置 */
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: inherit;
+}
+
+/* 列表重置 */
+ul, ol {
+  list-style: none;
+}
+
+/* 表单元素重置 */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+/* 移除所有元素的默认边框和轮廓 */
+:focus-visible {
+  outline: 2px solid var(--primary-color, #6F87C7);
+  outline-offset: 2px;
+}
+
+/* 图片重置 */
+img, svg, video, canvas, audio, iframe, embed, object {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 表格重置 */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+th, td {
+  text-align: left;
+  padding: 0;
+}
+
+/* 引用重置 */
+blockquote, q {
+  quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: '';
+  content: none;
+}
+
+/* 代码元素重置 */
+code, kbd, samp, pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  font-size: 1em;
+}
+
+/* 小文本重置 */
+small {
+  font-size: 80%;
+}
+
+/* 上标和下标重置 */
+sub, sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* 移除默认的下划线 */
+abbr[title] {
+  text-decoration: underline dotted;
+}
+
+/* 强调元素重置 */
+b, strong {
+  font-weight: bolder;
+}
+
+/* 斜体重置 */
+i, em {
+  font-style: italic;
+}
+
+/* 删除线重置 */
+s {
+  text-decoration: line-through;
+}
+
+/* 高亮重置 */
+mark {
+  background-color: transparent;
+  color: inherit;
+}
+
+/* 进度条重置 */
+progress {
+  vertical-align: baseline;
+}
+
+/* 移除搜索框的默认样式 */
+input[type="search"] {
+  -webkit-appearance: textfield;
+  appearance: textfield;
+  outline-offset: -2px;
+}
+
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* 移除数字输入框的箭头 */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+/* 占位符样式 */
+::placeholder {
+  color: var(--text-light, #90A4AE);
+  opacity: 1;
+}
+
+/* 选中文本样式 */
+::selection {
+  background-color: var(--primary-color, #6F87C7);
+  color: var(--text-white, #FFFFFF);
+}
+
+/* 滚动条样式（Webkit 浏览器） */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary, #F5F7FA);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color, #E0E0E0);
+  border-radius: var(--radius-sm, 4px);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-dark, #BDBDBD);
+}

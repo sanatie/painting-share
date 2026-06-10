@@ -1,0 +1,89 @@
+/* ====== 像素风字体 Zpix ====== */
+@font-face {
+  font-family: 'Zpix';
+  src: url('@/assets/fonts/zpix.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* 字体 */
+  --font-pixel: 'Zpix', 'Microsoft YaHei', sans-serif;
+  --font-pixel-mono: 'Zpix', 'Courier New', monospace;
+
+  /* 主色调 */
+  --primary-color: #6F87C7;
+  --primary-light: #8FA3D4;
+  --primary-dark: #5A6FB0;
+  --primary-hover: #7B92CC;
+
+  /* 辅助色 */
+  --secondary-color: #F5F7FA;
+  --accent-color: #FFB74D;
+  --success-color: #66BB6A;
+  --warning-color: #FFA726;
+  --error-color: #EF5350;
+  --info-color: #42A5F5;
+
+  /* 文字颜色 */
+  --text-primary: #2C3E50;
+  --text-secondary: #546E7A;
+  --text-light: #90A4AE;
+  --text-white: #FFFFFF;
+
+  /* 背景颜色 */
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #A5D6E8;
+  --bg-tertiary: #ECEFF1;
+  --bg-dark: #263238;
+
+  /* 边框颜色 */
+  --border-color: #E0E0E0;
+  --border-light: #F0F0F0;
+  --border-dark: #BDBDBD;
+
+  /* 阴影 */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+  --shadow-xl: 0 12px 24px rgba(0, 0, 0, 0.18);
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 50%;
+
+  /* 间距 */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+
+  /* 字体大小（像素字体加大） */
+  --font-size-xs: 14px;
+  --font-size-sm: 16px;
+  --font-size-base: 18px;
+  --font-size-lg: 20px;
+  --font-size-xl: 28px;
+  --font-size-2xl: 36px;
+  --font-size-3xl: 48px;
+
+  /* 过渡动画 */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* Z-index 层级 */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+}

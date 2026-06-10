@@ -1,0 +1,57 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# Node 依赖和构建产物
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 环境变量和密钥
+.env
+backend/.env
+frontend/.env
+*.env
+
+# 本地数据库和备份数据库
+*.db
+*.sqlite
+*.sqlite3
+backend/painting_share.db
+backend/painting_share_旧.db
+backend/painting_share_backup.db
+
+# 用户上传文件
+uploads/
+backend/uploads/
+backend/app/uploads/
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak

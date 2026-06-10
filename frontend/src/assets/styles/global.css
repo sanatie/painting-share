@@ -1,0 +1,298 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: url('/cursor.svg') 2 0, auto;
+}
+
+/* 链接和可点击元素使用手指光标 */
+a, button, [role="button"], .el-button, .el-input, .el-select,
+.el-upload, .el-switch, .el-tag, .el-card, .el-menu-item,
+.router-link, [onclick], input[type="text"], input[type="password"],
+textarea, select, label[for] {
+  cursor: url('/cursor-pointer.svg') 8 0, pointer;
+}
+
+body {
+  font-family: var(--font-pixel);
+  font-size: 18px;
+  background-color: #f5f5f5;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: unset;
+}
+
+/* 像素字体下所有元素统一使用 */
+h1, h2, h3, h4, h5, h6,
+p, span, div, a, li, ul, ol,
+label, input, textarea, select,
+button, th, td {
+  font-family: var(--font-pixel);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ===== Element Plus Message 游戏像素风格覆盖 ===== */
+
+/* Message 基础容器 */
+.el-message {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border: 2px solid !important;
+  border-radius: 4px !important;
+  padding: 14px 24px !important;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.4), 0 6px 16px rgba(0, 0, 0, 0.4) !important;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px) !important;
+  min-width: 200px !important;
+}
+
+/* Success 消息 - 绿色像素边框 */
+.el-message--success {
+  border-color: #1dd1a1 !important;
+  box-shadow: 0 4px 0 rgba(29, 209, 161, 0.3), 0 6px 16px rgba(0, 0, 0, 0.4) !important;
+}
+
+.el-message--success .el-message__content {
+  color: #1dd1a1 !important;
+}
+
+.el-message--success .el-message__icon {
+  color: #1dd1a1 !important;
+  filter: drop-shadow(0 0 4px rgba(29, 209, 161, 0.5));
+}
+
+/* Error 消息 - 红色像素边框 */
+.el-message--error {
+  border-color: #ff6b6b !important;
+  box-shadow: 0 4px 0 rgba(255, 107, 107, 0.3), 0 6px 16px rgba(0, 0, 0, 0.4) !important;
+}
+
+.el-message--error .el-message__content {
+  color: #ff6b6b !important;
+}
+
+.el-message--error .el-message__icon {
+  color: #ff6b6b !important;
+  filter: drop-shadow(0 0 4px rgba(255, 107, 107, 0.5));
+}
+
+/* Warning 消息 - 橙色像素边框 */
+.el-message--warning {
+  border-color: #feca57 !important;
+  box-shadow: 0 4px 0 rgba(254, 202, 87, 0.3), 0 6px 16px rgba(0, 0, 0, 0.4) !important;
+}
+
+.el-message--warning .el-message__content {
+  color: #feca57 !important;
+}
+
+.el-message--warning .el-message__icon {
+  color: #feca57 !important;
+  filter: drop-shadow(0 0 4px rgba(254, 202, 87, 0.5));
+}
+
+/* Info 消息 - 蓝色像素边框 */
+.el-message--info {
+  border-color: #48dbfb !important;
+  box-shadow: 0 4px 0 rgba(72, 219, 251, 0.3), 0 6px 16px rgba(0, 0, 0, 0.4) !important;
+}
+
+.el-message--info .el-message__content {
+  color: #48dbfb !important;
+}
+
+.el-message--info .el-message__icon {
+  color: #48dbfb !important;
+  filter: drop-shadow(0 0 4px rgba(72, 219, 251, 0.5));
+}
+
+/* 消息内容文字 */
+.el-message__content {
+  font-family: var(--font-pixel) !important;
+  font-size: 16px !important;
+  letter-spacing: 1px !important;
+  text-shadow: 0 0 8px currentColor;
+}
+
+/* 消息图标 */
+.el-message__icon {
+  font-size: 18px !important;
+  margin-right: 10px !important;
+}
+
+/* 关闭按钮 */
+.el-message__closeBtn {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.el-message__closeBtn:hover {
+  color: #fff !important;
+}
+
+/* ===== Element Plus 表单元素深色主题 ===== */
+
+/* Input / Select / Textarea 输入框 */
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select .el-input__wrapper {
+  background: rgba(12, 24, 50, 0.6) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+  box-shadow: none !important;
+}
+
+.el-input__inner,
+.el-textarea__inner {
+  color: #e0eaff !important;
+}
+
+.el-input__inner::placeholder,
+.el-textarea__inner::placeholder {
+  color: #5a7a98 !important;
+}
+
+/* Select 选中值颜色 */
+.el-select .el-input__inner {
+  color: #e0eaff !important;
+}
+
+/* Select 下拉弹出框 */
+.el-select-dropdown {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px) !important;
+  border-radius: 8px !important;
+}
+
+.el-select-dropdown__item {
+  color: #a0c0e0 !important;
+  font-family: var(--font-pixel) !important;
+}
+
+.el-select-dropdown__item:hover,
+.el-select-dropdown__item.hover {
+  background: rgba(72, 219, 251, 0.1) !important;
+  color: #48dbfb !important;
+}
+
+.el-select-dropdown__item.selected {
+  color: #1dd1a1 !important;
+  font-weight: bold;
+}
+
+.el-select-dropdown__item.is-disabled {
+  color: #3a5a78 !important;
+}
+
+/* Popper 通用弹出层（用于 dropdown-menu、autocomplete 等） */
+.el-popper {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+}
+
+.el-popper.is-light {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+}
+
+.el-popper.is-light .el-popper__arrow::before {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border-color: rgba(100, 160, 220, 0.2) !important;
+}
+
+/* Dropdown 菜单项 */
+.el-dropdown-menu {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px) !important;
+}
+
+.el-dropdown-menu__item {
+  color: #a0c0e0 !important;
+  font-family: var(--font-pixel) !important;
+}
+
+.el-dropdown-menu__item:hover {
+  background: rgba(72, 219, 251, 0.1) !important;
+  color: #48dbfb !important;
+}
+
+/* Dialog 对话框 */
+.el-dialog {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px) !important;
+}
+
+.el-dialog__title {
+  color: #e8f4ff !important;
+}
+
+.el-dialog__headerbtn .el-dialog__close {
+  color: #7a9ab8 !important;
+}
+
+/* MessageBox 确认框 */
+.el-message-box {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px) !important;
+}
+
+.el-message-box__title {
+  color: #e8f4ff !important;
+}
+
+.el-message-box__message {
+  color: #a0c0e0 !important;
+}
+
+/* Tooltip 提示框 */
+.el-tooltip__trigger {
+  outline: none;
+}
+
+.el-popper[role="tooltip"] {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+  color: #a0c0e0 !important;
+}
+
+/* Tag 标签弹出层 */
+.el-tag {
+  background: rgba(12, 24, 50, 0.6) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+  color: #a0c0e0 !important;
+}
+
+/* Table 表格弹出层 */
+.el-table__body-wrapper,
+.el-table__header-wrapper {
+  background: transparent !important;
+}
+
+/* Autocomplete 自动补全弹出层 */
+.el-autocomplete-suggestion {
+  background: rgba(12, 24, 50, 0.95) !important;
+  border: 1px solid rgba(100, 160, 220, 0.2) !important;
+}
+
+.el-autocomplete-suggestion li {
+  color: #a0c0e0 !important;
+}
+
+.el-autocomplete-suggestion li:hover {
+  background: rgba(72, 219, 251, 0.1) !important;
+}
+
+/* Input 字符计数器 */
+.el-input__count-inner {
+  background: transparent !important;
+  color: #5a7a98 !important;
+}
